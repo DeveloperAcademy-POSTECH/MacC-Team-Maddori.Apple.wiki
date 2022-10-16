@@ -1,3 +1,4 @@
 [[Home]]
- - [[💡 TIP]]
-   - [[Auto Assign 설정 방법]]
+
+[[💡 TIP]]
+ - [[Auto Assign 설정 방법]]
