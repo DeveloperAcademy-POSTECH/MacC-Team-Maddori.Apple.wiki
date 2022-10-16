@@ -1,26 +1,28 @@
-## 1. 아래 사이트에 들어가서 Add to Github 버튼을 누릅니다.
+# Auto Assign 설정
+
+### 1. 아래 사이트에 들어가서 Add to Github 버튼을 누릅니다.
 
 https://probot.github.io/apps/auto-assign/
 
 ![image](https://user-images.githubusercontent.com/78677571/196018705-c3772fe8-661f-481f-ad77-2092acc11de3.png)
 
 
-## 2. 추가할 oranigation을 선택합니다
+### 2. 추가할 oranigation을 선택합니다
 
 ![image](https://user-images.githubusercontent.com/78677571/196018758-3b6a2326-8e2a-4d24-9968-6a42f08601cd.png)
 
 
-## 3. 추가할 repository를 검색 후 추가합니다.
+### 3. 추가할 repository를 검색 후 추가합니다.
 
 ![image](https://user-images.githubusercontent.com/78677571/196018765-274550a5-7be9-441a-8f49-7d7475d1d4ae.png)
 
 
-## 4. 목록에 추가된 걸 확인합니다.
+### 4. 목록에 추가된 걸 확인합니다.
 
 ![image](https://user-images.githubusercontent.com/78677571/196018771-cbcce179-41b7-479f-b752-78e31b06e7f7.png)
 
 
-## 5. Update access를 눌러 업데이트 합니다.
+### 5. Update access를 눌러 업데이트 합니다.
 
 ![image](https://user-images.githubusercontent.com/78677571/196018776-066f5f2b-f9d3-4e7a-bad0-a57fabc4c46d.png)
 
