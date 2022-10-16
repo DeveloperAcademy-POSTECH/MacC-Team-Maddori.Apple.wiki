@@ -13,8 +13,7 @@
 - release
 - hotfix
 
-![*[https://techblog.woowahan.com/2553/](https://techblog.woowahan.com/2553/)*](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/33870eff-34ed-4d47-87a8-214f0dd34f89/Untitled.png)
-
+![image](https://user-images.githubusercontent.com/78677571/196020508-7a5b48f5-aed0-43cf-879a-94e486071e71.png)
 *[https://techblog.woowahan.com/2553/](https://techblog.woowahan.com/2553/)*
 
 ---
@@ -25,7 +24,8 @@
 
 배포(Release) 이력을 관리하기 위해 사용. 즉, 배포 가능한 상태만을 관리한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1f94e43b-b95d-44c5-9a7b-3250fb2f8047/Untitled.png)
+![image](https://user-images.githubusercontent.com/78677571/196020526-7b0ed516-1cc3-4d13-a166-2b095c420c41.png)
+
 
 ### 2. Develop Branch **(Default branch)**
 
@@ -35,7 +35,8 @@
 
 **평소에는 이 브랜치를 기반으로 개발을 진행한다.** 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b01354b4-7210-47c0-af73-9f1c4e3295a6/Untitled.png)
+![image](https://user-images.githubusercontent.com/78677571/196020536-636cc7e0-e89e-4779-86a5-cf8e0cf8d515.png)
+
 
 ### 3. Feature Branch
 
@@ -51,7 +52,8 @@ feature 브랜치는 새로운 기능 개발 및 버그 수정이 필요할 때�
 4. merge 후 브랜치를 삭제한다
 5. 새로운 기능에 대한 ‘feature’ 브랜치를 중앙 원격 저장소에 올린다.(push)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c560b6cf-16b4-4983-93d3-553282a3c0eb/Untitled.png)
+![image](https://user-images.githubusercontent.com/78677571/196020543-8941dc33-92b9-43ea-b480-8358fee4bbc4.png)
+
 
 ```bash
 // 'develop'브랜치에서 분기('main' 브랜치에서 따는 것이 아니다!)
@@ -74,7 +76,8 @@ release 브랜치에서는 배포를 위한 최종적인 버그 수정, 문서 �
 ‘master’ 브랜치에 병합한다. (이때, 병합한 커밋에 Release 버전 태그를 부여!)
 배포를 준비하는 동안 release 브랜치가 변경되었을 수 있으므로 배포 완료 후 ‘develop’ 브랜치에도 병합한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/295e0dc8-6f86-4fe0-8778-8832a4cfe1a9/Untitled.png)
+![image](https://user-images.githubusercontent.com/78677571/196020551-02d5cd1d-1c49-43c7-91b9-4142415926bd.png)
+
 
 ### 5. Hotfix Branch
 
@@ -89,7 +92,8 @@ release 브랜치에서는 배포를 위한 최종적인 버그 수정, 문서 �
 새로운 버전 이름으로 태그를 매긴다.
 3. hotfix 브랜치에서의 변경 사항은 ‘develop’ 브랜치에도 병합(merge)한다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2365ae8d-4f14-492a-982f-7b08de89c8b1/Untitled.png)
+![image](https://user-images.githubusercontent.com/78677571/196020559-471b27a0-2162-44b5-90b3-248007d3d420.png)
+
 
 ---
 
